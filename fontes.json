@@ -1,0 +1,114 @@
+{
+  "origem": "https://urbe.com.br/catalogos/",
+  "coletado_em": "2026-11-30",
+  "catalogos": [
+    {
+      "nome": "Andaime Fachadeiro",
+      "pasta": "catalogos/andaime-fachadeiro",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-andaime-fachadeiro-v2018.pdf",
+      "paginas": 1,
+      "sha256": "4347f4a94e269b9bbf2146959d86beeb92cede40434871291f609fbc2897e842",
+      "pdf_bytes": 106414,
+      "texto_caracteres": 1139
+    },
+    {
+      "nome": "Andaime Multidirecional",
+      "pasta": "catalogos/andaime-multidirecional",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-andaime-multidirecional-v2018.pdf",
+      "paginas": 1,
+      "sha256": "4a35b2cf31cbfbab350329100e82b2c0d903789719834df70df900e1e1835ccc",
+      "pdf_bytes": 86590,
+      "texto_caracteres": 1407
+    },
+    {
+      "nome": "Andaime Industrial",
+      "pasta": "catalogos/andaime-industrial",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-andaime-industrial-v2018.pdf",
+      "paginas": 1,
+      "sha256": "d79b1f3b15132a0bc4e755164d97463073e9b5ccea85607c2ae68cf45103e15a",
+      "pdf_bytes": 109134,
+      "texto_caracteres": 1078
+    },
+    {
+      "nome": "Andaime Tubular",
+      "pasta": "catalogos/andaime-tubular",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-andaime-tubular-v2018.pdf",
+      "paginas": 1,
+      "sha256": "1f0843d2255d8fb4c0850e1c61530ee663f4c2007fe775031011891045834f15",
+      "pdf_bytes": 111287,
+      "texto_caracteres": 893
+    },
+    {
+      "nome": "Balancim Elétrico",
+      "pasta": "catalogos/balancim-eletrico",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-balancim-eletrico-v2018.pdf",
+      "paginas": 1,
+      "sha256": "6446f98b52e297de17807f985aac34c1afd341c5e097019bd1d8a4c2695b5622",
+      "pdf_bytes": 87255,
+      "texto_caracteres": 1245
+    },
+    {
+      "nome": "Balancim Manivela",
+      "pasta": "catalogos/balancim-manivela",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/09/catalogo-digital-balancim-manivela-v2018.pdf",
+      "paginas": 1,
+      "sha256": "1c433299463e17ad14d3c23aa3ea212d8f65677fc76f10faebf5beef0e652014",
+      "pdf_bytes": 77780,
+      "texto_caracteres": 1216
+    },
+    {
+      "nome": "Cadeirinha Suspensa",
+      "pasta": "catalogos/cadeirinha-suspensa",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-cadeirinha-suspensa-v2018.pdf",
+      "paginas": 1,
+      "sha256": "1791868b6838c5758e889a27e5384243f6b5674bfe81e9fc4112a7be05cfc43c",
+      "pdf_bytes": 80921,
+      "texto_caracteres": 853
+    },
+    {
+      "nome": "Plataformas Aéreas de Trabalho",
+      "pasta": "catalogos/plataformas-aereas-de-trabalho",
+      "origem": "https://urbe.com.br/wp-content/uploads/2025/10/catalogo_plataformas_aereas_urbe-2025.pdf",
+      "paginas": 4,
+      "sha256": "539bb2e859fc0e300027e58fd1846386aaef65bb8745b10acff8fec628b83a8f",
+      "pdf_bytes": 1550070,
+      "texto_caracteres": 2064
+    },
+    {
+      "nome": "Tubo Equipado",
+      "pasta": "catalogos/tubo-equipado",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-tubo-equipado-v2018.pdf",
+      "paginas": 1,
+      "sha256": "ccd423d1416e7ea572cc3626176df94e77d407a50d185211baefccd78db3e474",
+      "pdf_bytes": 117522,
+      "texto_caracteres": 994
+    },
+    {
+      "nome": "Trava-Quedas",
+      "pasta": "catalogos/trava-quedas",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-trava-quedas-v2018.pdf",
+      "paginas": 1,
+      "sha256": "015aa85c5174465f2e568ed24350ab50eb9c4c612bf956b54096b1bda5940411",
+      "pdf_bytes": 92885,
+      "texto_caracteres": 883
+    },
+    {
+      "nome": "Bandeja de Proteção",
+      "pasta": "catalogos/bandeja-de-protecao",
+      "origem": "https://urbe.com.br/wp-content/uploads/2020/10/catalogo-digital-bandeja-protecao-v2018.pdf",
+      "paginas": 1,
+      "sha256": "c359edf7948609ef029510462e65e5d0e324c4d1604bfc4e3849297ed3d0055a",
+      "pdf_bytes": 96501,
+      "texto_caracteres": 1024
+    },
+    {
+      "nome": "Mini Grua",
+      "pasta": "catalogos/mini-grua",
+      "origem": "https://urbe.com.br/wp-content/uploads/2021/05/folheto_mini_grua_urbe.pdf",
+      "paginas": 1,
+      "sha256": "94c37d831bad72b4c43a7cb14872e448239a436914f04edeceefdfb77d9b22f0",
+      "pdf_bytes": 177117,
+      "texto_caracteres": 1697
+    }
+  ]
+}
