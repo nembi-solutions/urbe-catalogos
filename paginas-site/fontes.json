@@ -1,0 +1,523 @@
+{
+  "fontes_inventario": [
+    "https://urbe.com.br/",
+    "https://urbe.com.br/equipamentos/"
+  ],
+  "coleta": "2026-11-30",
+  "limites": "até quatro imagens locais, até duas no PDF; vídeos, SVGs e conteúdos dinâmicos omitidos; texto extraído do article, sem menus e rodapés",
+  "equipamentos": [
+    {
+      "slug": "andaime-fachadeiro",
+      "url_solicitada": "https://urbe.com.br/equipamentos/andaime-fachadeiro/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/andaime-fachadeiro/",
+      "titulo": "Andaime Fachadeiro",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime-fachadeiro-urbe-1.jpg",
+          "alt": "Andaime Fachadeiro Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/andaime-fachadeiro-urbe-1024x683.jpg",
+          "alt": "Andaime Fachadeiro Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2021/06/andaime-fachadeiro-novo.png",
+          "alt": ""
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2021/06/andaime-fachadeiro-urbe-novo-2.png",
+          "alt": ""
+        }
+      ],
+      "blocos_texto": 17,
+      "pdf": "repositorio/paginas-site/andaime-fachadeiro/andaime-fachadeiro.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 169550,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=gUrNz_mKFKc",
+          "titulo": "Andaime Fachadeiro Urbe - Video Montagem do Equipamento"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Adih0seJw6s",
+          "titulo": "Andaime Fachadeiro Urbe"
+        }
+      ]
+    },
+    {
+      "slug": "andaime-industrial",
+      "url_solicitada": "https://urbe.com.br/equipamentos/andaime-industrial/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/andaime-industrial/",
+      "titulo": "Andaime Industrial",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime-industrial-urbe.jpg",
+          "alt": "Andaime Industrial Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/andaime-industrial-urbe-1-1024x815.jpg",
+          "alt": ""
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime-industrial-principal.jpg",
+          "alt": "Andaime Industrial Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime_industrial_urbe_11.jpg",
+          "alt": "Andaime Industrial Urbe"
+        }
+      ],
+      "blocos_texto": 19,
+      "pdf": "repositorio/paginas-site/andaime-industrial/andaime-industrial.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 120948,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=4P92bDFMxIk",
+          "titulo": "Andaime Industrial"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Iha2TavpUcw",
+          "titulo": "Montagem Andaime Industrial - Aluguel Andaimes Urbe"
+        }
+      ]
+    },
+    {
+      "slug": "andaime-multidirecional",
+      "url_solicitada": "https://urbe.com.br/equipamentos/andaime-multidirecional/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/andaime-multidirecional/",
+      "titulo": "Andaime Multidirecional",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime-multidirecional.jpg",
+          "alt": "Andaime Multidirecional Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/andaime-multidirecional-urbe-1.jpg",
+          "alt": "Andaime Multidirecional Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime_multidirecional_urbe_01.jpg",
+          "alt": "Andaime Multidirecional Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime_multidirecional_urbe_02.jpg",
+          "alt": "Andaime Multidirecional Urbe"
+        }
+      ],
+      "blocos_texto": 19,
+      "pdf": "repositorio/paginas-site/andaime-multidirecional/andaime-multidirecional.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 192992,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=i7XtkPBCeXQ",
+          "titulo": "Andaime Multidirecional Urbe"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=QtE154rk_dA",
+          "titulo": "Andaime Multidirecional Urbe"
+        }
+      ]
+    },
+    {
+      "slug": "andaime-tubular",
+      "url_solicitada": "https://urbe.com.br/equipamentos/andaime-tubular/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/andaime-tubular/",
+      "titulo": "Andaime Tubular",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime-tubular-urbe-1.jpg",
+          "alt": "Andaime Tubular Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/andaime-tubular-urbe-.jpg",
+          "alt": ""
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime-tubular-urbe-2.jpg",
+          "alt": "Andaime Tubular"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/andaime-tubular-acessorios.jpg",
+          "alt": "Andaime Tubular"
+        }
+      ],
+      "blocos_texto": 18,
+      "pdf": "repositorio/paginas-site/andaime-tubular/andaime-tubular.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 74260,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=CWyHlhy3K8k",
+          "titulo": "Andaime Tubular Urbe"
+        }
+      ]
+    },
+    {
+      "slug": "balancim-eletrico",
+      "url_solicitada": "https://urbe.com.br/equipamentos/balancim-eletrico/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/balancim-eletrico/",
+      "titulo": "Balancim Elétrico",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/balancim-eletrico-urbe.jpg",
+          "alt": "Balancim Elétrico Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/balancim-eletrico-urbe-1-1024x614.jpg",
+          "alt": "Balancim Elétrico Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/balancim-urbe-center.jpg",
+          "alt": "Balancim Elétrico Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/balancim-eletrico-painel.jpg",
+          "alt": "Balancim Elétrico Urbe"
+        }
+      ],
+      "blocos_texto": 18,
+      "pdf": "repositorio/paginas-site/balancim-eletrico/balancim-eletrico.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 159850,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=6zasd5XciKw",
+          "titulo": "Balancim Elétrico Urbe - Montagem e Operação do Equipamento"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=oLoixRTyHLk",
+          "titulo": "Balancim Elétrico Urbe - Montagem e Locação"
+        }
+      ]
+    },
+    {
+      "slug": "balancim-manivela",
+      "url_solicitada": "https://urbe.com.br/equipamentos/balancim-manivela/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/balancim-manivela/",
+      "titulo": "Balancim Manivela",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/balacim-manivela-urbe.jpg",
+          "alt": "Balancim Manivela Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/balancim-manivela-urbe-1.jpg",
+          "alt": "Balancim Manivela Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/balancim_manivela-galeria.jpg",
+          "alt": "Balancim Manivela Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/balancim_manivela_urbe_11.jpg",
+          "alt": "Balancim Manivela Urbe"
+        }
+      ],
+      "blocos_texto": 18,
+      "pdf": "repositorio/paginas-site/balancim-manivela/balancim-manivela.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 111773,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=n-u2baUvS8Q",
+          "titulo": "Balancim Manivela Urbe - Equipamento para Construção Civil - Andaimes Urbe"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Lr0lcMBGreM",
+          "titulo": "Balancim Manivela Urbe - Montagem e Locação de Balancins"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mAXRSboEVzQ",
+          "titulo": "Passagem Cabo Balancim Manivela"
+        }
+      ]
+    },
+    {
+      "slug": "bandeja-de-protecao",
+      "url_solicitada": "https://urbe.com.br/equipamentos/bandeja-de-protecao/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/bandeja-de-protecao/",
+      "titulo": "Bandeja de Proteção",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/bandeja-de-protecao-urbe.jpg",
+          "alt": "Bandeja de Proteção Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/bandeja-protecao-urbe-1024x614.jpg",
+          "alt": "Bandeja de Proteção Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/bandeja_de_protecao_galeria.jpg",
+          "alt": "Bandeja de Proteção Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/bandeja_de_protecao_urbe_21.jpg",
+          "alt": "Bandeja de Proteção Urbe"
+        }
+      ],
+      "blocos_texto": 16,
+      "pdf": "repositorio/paginas-site/bandeja-de-protecao/bandeja-de-protecao.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 83164,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=BzNUDk7znBE",
+          "titulo": "Suporte de Bandeja BA"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Oaw2DmGmvNI",
+          "titulo": "Bandeja de Proteção FG"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YmQlMg1HxJc",
+          "titulo": "Bandeja de Proteção Urbe"
+        }
+      ]
+    },
+    {
+      "slug": "cadeirinha-suspensa",
+      "url_solicitada": "https://urbe.com.br/equipamentos/cadeirinha-suspensa/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/cadeirinha-suspensa/",
+      "titulo": "Cadeirinha Suspensa",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/cadeirinha-urbe.jpg",
+          "alt": "Cadeirinha Suspensa Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/cadeirinha-suspenca-urbe-1024x769.jpg",
+          "alt": "Cadeirinha Suspensa Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/cadeirinha_urbe1.jpg",
+          "alt": "Cadeirinha Suspensa Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/cadeirinha_urbe_21.jpg",
+          "alt": "Cadeirinha Suspensa Urbe"
+        }
+      ],
+      "blocos_texto": 14,
+      "pdf": "repositorio/paginas-site/cadeirinha-suspensa/cadeirinha-suspensa.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 122409,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=g3fyUEdhOWo",
+          "titulo": "Cadeirinha Trava-Queda - Andaimes Urbe"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_uvz7PwfML0",
+          "titulo": "Cadeirinha Suspensa - Andaimes Urbe"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=P5ppwJpSIuQ",
+          "titulo": "Passagem Cabo Cadeirinha Suspensa Urbe"
+        }
+      ]
+    },
+    {
+      "slug": "mini-grua",
+      "url_solicitada": "https://urbe.com.br/equipamentos/mini-grua/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/mini-grua/",
+      "titulo": "Mini Grua",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2021/05/mini-grua-urbe.png",
+          "alt": "Mini Grua Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/mini-grua-urbe.jpg",
+          "alt": "Mini Grua Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2021/05/mini-grua-lanca-extensora-1.jpg",
+          "alt": "Mini Grua LE Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2021/05/mini-grua-urbe-1.jpg",
+          "alt": "Mini Grua LE Urbe"
+        }
+      ],
+      "blocos_texto": 17,
+      "pdf": "repositorio/paginas-site/mini-grua/mini-grua.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 82084,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=k1elikkWKkQ",
+          "titulo": "Mini Grua Urbe"
+        }
+      ]
+    },
+    {
+      "slug": "plataforma-elevatoria-movel-de-trabalho-pemt",
+      "url_solicitada": "https://urbe.com.br/equipamentos/plataforma-elevatoria-movel-de-trabalho-pemt/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/plataforma-elevatoria-movel-de-trabalho-pemt/",
+      "titulo": "Plataforma Elevatória Móvel de Trabalho – PEMT",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/plataformas-aereas-de-trabalho-1200x458.jpg",
+          "alt": "Plataformas Aéreas de Trabalho"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/plataforma-aera-genie-1024x646.jpg",
+          "alt": "Plataforma Aerea Genie"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2026/07/pemt-tesoura-plataforma-locacao-683x1024.jpg",
+          "alt": ""
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/plataforma-aerea-articulada-urbe.jpg",
+          "alt": "Plataforma Aérea Articulada Urbe"
+        }
+      ],
+      "blocos_texto": 11,
+      "pdf": "repositorio/paginas-site/plataforma-elevatoria-movel-de-trabalho-pemt/plataforma-elevatoria-movel-de-trabalho-pemt.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 118874,
+      "videos": []
+    },
+    {
+      "slug": "trava-quedas",
+      "url_solicitada": "https://urbe.com.br/equipamentos/trava-quedas/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/trava-quedas/",
+      "titulo": "Trava-Quedas",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/trava-quedas-urbe.jpg",
+          "alt": ""
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/trava-quedas-urbe-1024x685.jpg",
+          "alt": "Trava Quedas Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/trava_quedas_galeria.jpg",
+          "alt": "Trava Quedas Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/trava_quedas_urbe_31.jpg",
+          "alt": "Trava Quedas Urbe"
+        }
+      ],
+      "blocos_texto": 14,
+      "pdf": "repositorio/paginas-site/trava-quedas/trava-quedas.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 125288,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=g3fyUEdhOWo",
+          "titulo": "Cadeirinha Trava-Queda - Andaimes Urbe"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=V258YInD20U",
+          "titulo": "Trava Quedas Urbe"
+        }
+      ]
+    },
+    {
+      "slug": "tubo-equipado",
+      "url_solicitada": "https://urbe.com.br/equipamentos/tubo-equipado/",
+      "erros": [],
+      "url_final": "https://urbe.com.br/equipamentos/tubo-equipado/",
+      "titulo": "Tubo Equipado",
+      "imagens": [
+        {
+          "arquivo": "imagem-01.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/tubo-equipado-urbe.jpg",
+          "alt": "Tubo Equipado Urbe"
+        },
+        {
+          "arquivo": "imagem-02.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/09/tubo-equipado-urbe-1.jpg",
+          "alt": "Tubo Equipado Urbe"
+        },
+        {
+          "arquivo": "imagem-03.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/tubo-equipado-urbe.jpeg",
+          "alt": "Tubo Equipado Urbe"
+        },
+        {
+          "arquivo": "imagem-04.jpg",
+          "fonte": "https://urbe.com.br/wp-content/uploads/2020/08/tubo_equipado_urbe_11.jpg",
+          "alt": "Tubo Equipado Urbe"
+        }
+      ],
+      "blocos_texto": 17,
+      "pdf": "repositorio/paginas-site/tubo-equipado/tubo-equipado.pdf",
+      "paginas_pdf": 2,
+      "bytes_pdf": 43752,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=g8OzcnZ84Jw",
+          "titulo": "Tubo Equipado Urbe"
+        }
+      ]
+    }
+  ],
+  "redirecionamentos": [
+    {
+      "url_solicitada": "https://urbe.com.br/equipamentos/plataformas-aereas/",
+      "url_final": "https://urbe.com.br/equipamentos/plataforma-elevatoria-movel-de-trabalho-pemt/"
+    }
+  ]
+}
